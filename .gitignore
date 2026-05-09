@@ -1,0 +1,15 @@
+# Build / install artifacts
+node_modules/
+dist/
+build/
+*.tgz
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local env / runtime
+.env
+.env.local
+*.log
